@@ -36,3 +36,54 @@ button{ -webkit-tap-highlight-color:transparent }
 @keyframes sparkle-drift{to{transform:translateY(10px);opacity:.65}}
 .dpad>button,.dpad div button,.interact-button{touch-action:none;user-select:none}
 @media(max-width:600px){.menu-card{border-radius:29px}.menu-card:after{right:17px;top:14px}.interaction-prompt{bottom:112px}.hud-right{gap:6px}}
+
+/* 2026 cozy polish pass — soft, playful UI with clearer hierarchy */
+:root{--ink:#51443c;--muted:#8d7d6e;--rose:#d98293;--sage:#87a982;--line:#e8d4c1;--shadow:0 20px 60px #394d3d24}
+body{font-smoothing:antialiased;-webkit-font-smoothing:antialiased}
+#game-shell{isolation:isolate}
+#game-canvas{outline:none}
+.menu-card{width:min(465px,94vw);padding:clamp(27px,5vw,44px);border-radius:38px;background:linear-gradient(150deg,#fffefaef,#fff4e8f4);box-shadow:0 32px 90px #41594b3b,0 8px 0 #dfc9b5;animation:menu-arrive .65s cubic-bezier(.2,.8,.2,1) both}
+.menu-card:before{border-color:#dfc7ae}
+.menu-card h1{font-size:clamp(44px,8vw,68px);letter-spacing:-2.8px}
+.menu-copy{font-size:14px;max-width:290px}
+.menu-buttons{gap:12px}
+.primary,.secondary,.text-button{min-height:48px;letter-spacing:.15px}
+.primary{box-shadow:0 5px 0 #b86f7b,0 12px 20px #c47e8a20}
+.secondary{border:1px solid #d4e0c9}
+.menu-foot{letter-spacing:.25px}
+@keyframes menu-arrive{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+.hud-brand,.coin-pill,.round-button{background:linear-gradient(180deg,#fffdf6f5,#fff5e8f2);border-color:#fff;backdrop-filter:blur(14px)}
+.hud-brand{border-radius:22px}
+.coin-pill{font-size:14px}
+.round-button{width:46px;height:46px;transition:transform .18s,box-shadow .18s}
+.round-button:hover{transform:translateY(-2px) rotate(-3deg);box-shadow:0 8px 20px #425b4a30}
+.world-tip{border:1px solid #ffffff;background:#fffaf0ee;box-shadow:0 8px 24px #445b4b1e}
+.interaction-prompt{font-size:13px;box-shadow:0 12px 32px #425b4a2c;animation:prompt-bob 2.4s ease-in-out infinite}
+@keyframes prompt-bob{50%{transform:translate(-50%,-4px)}}
+.modal-backdrop{background:#34473f70;backdrop-filter:blur(9px)}
+.modal-card{border-radius:30px;padding:clamp(20px,4vw,30px);box-shadow:0 28px 90px #263c344f,0 6px 0 #dfcbb8}
+.modal-card h2{font-size:clamp(25px,5vw,33px);letter-spacing:-.6px}
+.modal-close{width:39px;height:39px;font-size:21px}
+.modal-actions button,.modal-button,.map-place,.bag-item{border:1px solid #f0e2d3;box-shadow:0 3px 0 #eddfd0;transition:transform .16s,box-shadow .16s,background .16s}
+.modal-actions button:hover,.modal-button:hover{transform:translateY(-2px);box-shadow:0 6px 12px #80634b20}
+.map-grid{gap:12px}
+.map-place{padding:16px;border-radius:18px;background:linear-gradient(155deg,#fffefa,#fff8ef)}
+.map-place span{font-size:30px}
+.map-place b{font-size:15px}
+.bag-item{border-radius:16px;background:linear-gradient(155deg,#fffefa,#fdf5e9)}
+.game-toast{border:1px solid #ffffff70;box-shadow:0 10px 28px #334e3e35;backdrop-filter:blur(8px)}
+.loading-card{border-radius:30px;padding:34px;border:2px solid #fff;background:linear-gradient(150deg,#fffdf7,#fff4e7)}
+.loading-mascot{filter:drop-shadow(0 5px 0 #e6d3bf)}
+.loading-track{height:10px}
+#mobile-controls button{touch-action:none;user-select:none;-webkit-user-select:none}
+#mobile-controls .interact-button{box-shadow:0 6px 0 #b76e7a,0 12px 22px #455b4a26}
+@media(max-width:600px){
+ .menu-card{border-radius:32px}
+ .menu-card h1{letter-spacing:-1.9px}
+ .hud-right{gap:5px}
+ .round-button{width:41px;height:41px}
+ .coin-pill{padding:0 12px}
+ .map-grid{grid-template-columns:1fr 1fr}
+ .map-place{padding:12px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
