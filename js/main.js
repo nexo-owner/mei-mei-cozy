@@ -3,6 +3,7 @@ import { initCooking } from './games/cooking.js';
 import { initCleaning } from './games/cleaning.js';
 import { initWorld } from './world.js';
 import { initImmersion } from './immersion.js';
+import { bootCozy3D } from './3d-world.js';
 import { startIsland } from './game3d.js';
 
 const SAVE_KEY = 'mei-mei-cozy-save';
